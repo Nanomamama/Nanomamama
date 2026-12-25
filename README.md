@@ -1,38 +1,95 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Nuengdiaw Thiaksriboon
-==============================================================================================================================================
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07172d,55:0b2545,100:1d4ed8&height=185&section=header&text=Nuengdiaw%20Thiaksriboon&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20PHP%20%E2%80%A2%20MariaDB%20%E2%80%A2%20Docker&descAlignY=62&descSize=15&descColor=bae6fd" width="100%" alt="Nuengdiaw Thiaksriboon — Full-Stack Developer" />
+</div>
 
-Computer Science student
-------------------------
-
-Learning to code The languages ​​used for learning are html, css, js, react, php.
-
-* 🌍  I'm based in Thailand, Loei
-* 🖥️  See my portfolio at [Github](http://github.com/Nanomamama)
-* ✉️  You can contact me at [sb6640248131@lru.ac.th](mailto:sb6640248131@lru.ac.th)
-
-### Skills
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+<p align="center">
+  <a href="https://profile-portfolio-0gow.onrender.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-profile--portfolio--0gow.onrender.com-0b2545?style=for-the-badge&logo=render&logoColor=38bdf8" alt="Portfolio" />
+  </a>
+  <a href="mailto:nanoone342@gmail.com">
+    <img src="https://img.shields.io/badge/Email-nanoone342%40gmail.com-1d4ed8?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
+  </a>
+  <a href="https://github.com/Nanomamama" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Nanomamama-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
+  </a>
 </p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://discord.com/users/nano" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/na.no.936910/?locale=th_TH" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/Nanomamama" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/div_nano/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a></p>
-<b>My GitHub Stats</b>
+### Hi there 👋, I'm Nuengdiaw Thiaksriboon (`NT.`)
 
-<a href="http://www.github.com/Nanomamama"><img src="https://github-readme-stats.vercel.app/api?username=Nanomamama&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Nanomamama's GitHub stats" /></a>
+I'm a **Full-Stack Developer** and Computer Science student at **Loei Rajabhat University** focused on building secure, dependable production web applications — from clean UI/UX down to APIs, databases, and automated testing.
 
-<a href="http://www.github.com/Nanomamama"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Nanomamama&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+- 💼 **Recent Experience:** Full-Stack Developer Intern at **JL HOME Co., Ltd. (Horpark.com)** — shipped **41 merged PRs across 34 feature branches** (100% merged) spanning SaaS Admin Dashboards, PMS billing, BoostSMS/OTP & LINE workflows, security hardening (`HttpOnly` Auth, CORS, KYC/PDPA), Docker, and **522/522 passing Vitest tests**
+- 🌍 **Based in:** Thailand
+- 🌐 **Portfolio:** [profile-portfolio-0gow.onrender.com](https://profile-portfolio-0gow.onrender.com)
+- ✉️ **Contact:** [nanoone342@gmail.com](mailto:nanoone342@gmail.com)
+- 🎯 **Open to:** Full-Stack / Web Developer opportunities
 
-<a href="https://github.com/Nanomamama" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanomamama&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+---
 
-### Support Me
+### 🛠️ Tech Stack
 
-<ul style="list-style-type: none; margin: 0;">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,html,css,bootstrap,php,nodejs,mysql,postgres,docker,vitest,git,github,figma,vscode" alt="Tech Stack Icons" />
+</p>
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/nano"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
+| Category | Technologies & Practices |
+| :--- | :--- |
+| **Frontend** | React, TypeScript, JavaScript (ES6+), Vite, HTML5, CSS3, Bootstrap, Responsive & Accessible UI |
+| **Backend & Integrations** | PHP (REST APIs, FastCGI, PHPMailer), Queue Workers, BoostSMS / OTP API, LINE Login & Messaging |
+| **Database & Security** | MariaDB, MySQL, PostgreSQL, HttpOnly Cookie Auth, CORS & Security Headers, RBAC, KYC & PDPA, Secure WebP Uploads |
+| **Testing & DevOps** | Vitest (Unit / Component / API), Playwright, oxlint, Docker & Docker Compose, Git / GitHub CI |
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.ko-fi.com/nano"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a></li>
+---
 
-</ul>
+### 🚀 Featured Work & Deployed Applications
+
+| Project | Role / Focus | Highlights | Live Link |
+| :--- | :--- | :--- | :---: |
+| **Horpark.com** *(JL HOME Co., Ltd.)* | Full-Stack Developer Intern | Production Dormitory Marketplace & PMS SaaS — 34 branches / 41 PRs, HttpOnly Auth & KYC/PDPA, BoostSMS/OTP & LINE, Pro SaaS Analytics & Reviews UI, 522/522 Vitest tests | *(Company Production)* |
+| **Queue Booking System** | Full-Stack Developer | Appointment scheduling, product orders, payment slip upload verification, admin user/activity management, JSON location APIs & PHPMailer alerts | [Live Demo ↗](https://khamaon.com/mango/user/index.php) |
+| **NextLRU — Training System** | Co-Developer | Loei Rajabhat University CS training portal with full CRUD scheduling, registrations, automated confirmations & bulk email broadcasts | [Live Demo ↗](https://nextlru.lru.ac.th/) |
+| **Mango Loei Database** | Full-Stack Developer | Local mango variety research database (Bu Hom, Chiang Khan) integrated with an AI deep-learning image classifier demo | [Live Demo ↗](https://mangoloei.lru.ac.th/) |
+| **DemenScan** | Web Developer | Accessible, senior-friendly cognitive self-assessment web application for independent digital health screening | [Live Demo ↗](https://demenscan.42web.io/) |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/Nanomamama">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nanomamama&show_icons=true&count_private=true&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&bg_color=0b192c&hide_border=true" alt="Nuengdiaw's GitHub Stats" />
+  </a>
+  <a href="https://github.com/Nanomamama">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanomamama&layout=compact&langs_count=8&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&bg_color=0b192c&hide_border=true&custom_title=Top%20Languages" alt="Top Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Nanomamama">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nanomamama&stroke=38bdf8&background=0b192c&ring=38bdf8&fire=38bdf8&currStreakNum=ffffff&currStreakLabel=38bdf8&sideNums=ffffff&sideLabels=e2e8f0&dates=94a3b8&hide_border=true" alt="GitHub Streak" />
+  </a>
+</p>
+
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://profile-portfolio-0gow.onrender.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0b2545?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/Nanomamama" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/na.no.936910/?locale=th_TH" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=ffffff" alt="Facebook" />
+  </a>
+  <a href="https://www.instagram.com/div_nano/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=ffffff" alt="Instagram" />
+  </a>
+  <a href="mailto:nanoone342@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
+  </a>
+</p>
